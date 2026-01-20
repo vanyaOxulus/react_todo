@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.text {
+  font-size: 24px;
+  margin: 0px 0px;
+}
+
+.completed{
+  text-decoration: line-through;
+}
+
+.item {
+  border: 3px solid black;
+  padding: 4px;
+  padding-left: 20px;
+  display: flex;
+  max-width: 400px;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.title{
+  font-size: 36px;
+  margin: 0px 0px;
+  font-weight: bold;
+}
+
+.contactsList {
+  margin: 0;
+  color: aliceblue;
+}
+
+.ItemButtons {
+  display: flex;
+  gap: 10px;
+}
+
+.tasklist {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 12px;
+}
+
+.todoInput{
+  margin-left: 12px;
+}
+
+.newtodo {
+  margin-left: 12px;
+}
+
+.TodosButtons {
+  margin-left: 12px;
+  padding-bottom: 12px;
+}
+
+.SingleTodoAbout {
+  display: flex;
+  flex-direction:column ;
+  padding: 16px;
+  gap: 8px;
+
+}
+
+.link {
+  color: white;
+  text-decoration: none;
+  margin-right: 16px;
+  font-size: 18px;
+}
+
+.activeLink {
+  color: #9b84ff;
+  border-bottom: 2px solid #9b84ff;
+}
+
+.loginform {
+  margin-top: 24px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}

@@ -1,0 +1,25 @@
+{
+  "contacts": [
+    {
+      "id": "d3a6",
+      "name": "Vova",
+      "lastName": "Loh",
+      "about": "iwekjdfnwekjfnariwjkgfnvrielvnriekjlfvnliufkdjgvnru"
+    },
+    {
+      "id": "1f49",
+      "name": "Vova",
+      "lastName": "Loh",
+      "about": "iwekjdfnwekjfnariwjkgfnvrielvnriekjlfvnliufkdjgvnru"
+    }
+  ],
+  "todos": [],
+  "auth": [
+    {
+      "id": "ea18",
+      "login": "vanya",
+      "email": "sdsad@efe.awda",
+      "password": "Loom09n12B$"
+    }
+  ]
+}

@@ -1,11 +1,3 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
 
 @media (prefers-reduced-motion: no-preference) {
   .App-logo {
@@ -13,15 +5,26 @@
   }
 }
 
-.App-header {
-  background-color: #282c34;
+.main {
+  background-color: #434363;
   min-height: 100vh;
+}
+
+.App-header {
+  background-color: #242425;
+  min-height: 100px;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  gap:20px;
   align-items: center;
   justify-content: center;
   font-size: calc(10px + 2vmin);
   color: white;
+}
+
+a {
+  color: #434363;
+  text-decoration: none;
 }
 
 .App-link {
